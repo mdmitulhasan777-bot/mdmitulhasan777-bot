@@ -116,3 +116,9 @@ To build scalable digital businesses, create useful technology solutions, and he
 **Building Brands | Growing Businesses | Creating Digital Solutions**
 
 </div>
+
+## 🐍 GitHub Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mdmitulhasan777-bot/mdmitulhasan777-bot/output/github-contribution-snake.svg" alt="Contribution Snake" width="100%"/>
+</div>
