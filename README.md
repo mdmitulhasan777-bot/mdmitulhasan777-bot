@@ -32,11 +32,13 @@ I focus on combining business strategy, technology, e-commerce, and digital mark
 ## 🏢 My Businesses
 
 ### 1. DigiGhor
+
 Digital solutions for modern businesses.
 
 Website: https://digighor.online
 
 ### 2. Friends Gallery
+
 E-commerce brand focused on Islamic clothing and reseller business solutions.
 
 Website: https://friendsgallery07.com
@@ -117,8 +119,12 @@ To build scalable digital businesses, create useful technology solutions, and he
 
 </div>
 
+---
+
 ## 🐍 GitHub Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mdmitulhasan777-bot/mdmitulhasan777-bot/output/github-contribution-snake.svg" alt="Contribution Snake" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/mdmitulhasan777-bot/mdmitulhasan777-bot/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+
 </div>
