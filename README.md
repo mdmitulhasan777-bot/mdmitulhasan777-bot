@@ -1,4 +1,4 @@
-
+ 
 <div align="center">
 
 # Md Mitul Hasan
@@ -32,13 +32,11 @@ I focus on combining business strategy, technology, e-commerce, and digital mark
 ## 🏢 My Businesses
 
 ### 1. DigiGhor
-
 Digital solutions for modern businesses.
 
 Website: https://digighor.online
 
 ### 2. Friends Gallery
-
 E-commerce brand focused on Islamic clothing and reseller business solutions.
 
 Website: https://friendsgallery07.com
@@ -46,7 +44,8 @@ Website: https://friendsgallery07.com
 ## 💻 Skills & Expertise
 
 - HTML & CSS
-- Laravel
+- JavaScript
+- PHP & Laravel
 - Landing Page Development
 - Meta Business Suite
 - Facebook & Instagram Marketing
@@ -125,6 +124,6 @@ To build scalable digital businesses, create useful technology solutions, and he
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mdmitulhasan777-bot/mdmitulhasan777-bot/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/mdmitulhasan777-bot/mdmitulhasan777-bot/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
 
 </div>
